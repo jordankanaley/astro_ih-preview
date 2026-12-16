@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Georgia, serif">
+  <rect width="1200" height="630" fill="#47422f"/>
+  <path d="M-20 500 L260 500 L260 300 L520 300 L520 440 L820 440 L820 210 L1120 210 L1120 380 L1240 380" fill="none" stroke="#bfab5d" stroke-width="2" opacity="0.5"/>
+  <text x="80" y="176" fill="#e5e1cf" font-size="30" font-weight="400" letter-spacing="7">IMAGINE HOME</text>
+  <text x="80" y="320" fill="#fbf9f3" font-size="76" font-weight="300">Interior design,</text>
+  <text x="80" y="404" fill="#fbf9f3" font-size="76" font-weight="300">from the room to the receipt.</text>
+  <text x="80" y="486" fill="#bfab5d" font-size="24" font-family="'Courier New', monospace" letter-spacing="3">THE OPERATING SYSTEM FOR SPATIAL COMMERCE</text>
+</svg>
